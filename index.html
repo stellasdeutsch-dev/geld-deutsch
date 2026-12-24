@@ -570,7 +570,7 @@ function render(){
   }else{
     $('swaprow').innerHTML='<span class="box" style="border-color:var(--gold);color:var(--gold2)">'+
       $('word').textContent+'</span>';
-    $('swapnote').innerHTML='Здесь переставлять нечего — единиц нет. Но правило про <b>одно слово без пробелов</b> работает всегда, даже если число длиной в двадцать букв.';
+    $('swapnote').innerHTML='Здесь переставлять нечего: пары “десятки и единицы” тут нет. Но правило про <b>одно слово без пробелов</b> работает всегда, даже если число длиной в двадцать букв.';
   }
 }
 $('numin').addEventListener('input',render);
